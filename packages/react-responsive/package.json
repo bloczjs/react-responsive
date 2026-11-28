@@ -40,7 +40,7 @@
     "prepublishOnly": "rm -rf lib && pnpm build"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "tsdown": "^0.23.3"
   },
   "peerDependencies": {
